@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>MATLAB Editor</title>
+  <link rel="stylesheet" href="style.css" />
+
+  <!-- Monaco Editor (local) -->
+  <script src="node_modules/monaco-editor/min/vs/loader.js"></script>
+</head>
+<body>
+
+  <!-- Toolbar -->
+  <div id="toolbar">
+    <div id="toolbar-left">
+      <button class="tb-btn" id="btn-new"    title="New File">&#43;</button>
+      <button class="tb-btn" id="btn-open"   title="Open File">&#128194;</button>
+      <button class="tb-btn" id="btn-save"   title="Save">&#128190;</button>
+      <div class="tb-sep"></div>
+      <button class="tb-btn tb-run" id="btn-run" title="Run (F5)">&#9654; Run</button>
+      <button class="tb-btn" id="btn-run-section" title="Run Section">&#9654;&#9654;</button>
+      <div class="tb-sep"></div>
+      <button class="tb-btn" id="btn-comment"   title="Comment">%+</button>
+      <button class="tb-btn" id="btn-uncomment" title="Uncomment">%-</button>
+      <div class="tb-sep"></div>
+      <button class="tb-btn" id="btn-indent"   title="Indent">&#8594;</button>
+      <button class="tb-btn" id="btn-unindent" title="Unindent">&#8592;</button>
+    </div>
+    <div id="toolbar-right">
+      <span id="file-label">Untitled.m</span>
+    </div>
+  </div>
+
+  <!-- Editor container -->
+  <div id="editor-container"></div>
+
+  <!-- Status bar -->
+  <div id="statusbar">
+    <span id="status-position">Ln 1, Col 1</span>
+    <span id="status-lang">MATLAB</span>
+  </div>
+
+  <script src="editor.js"></script>
+</body>
+</html>

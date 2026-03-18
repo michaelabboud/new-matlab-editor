@@ -1,0 +1,28 @@
+# macOS
+.DS_Store
+.AppleDouble
+.LSOverride
+
+# MATLAB
+*.asv
+*.m~
+slprj/
+*.mex*
+octave-workspace
+
+# Editor/IDE
+.vscode/
+.idea/
+
+# Build output
+build/
+dist/
+*.o
+*.obj
+
+# Logs
+*.log
+
+# Node
+node_modules/
+package-lock.json
